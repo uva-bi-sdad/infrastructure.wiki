@@ -26,10 +26,10 @@ anaconda3_acabezas:
       - NB_UID=1029
 ```
 
-**image **is the docker image to be used from dockerhub.
-**ports **refer to the port mapping - external port on the left, internal port on the right. This means that if you map port x to port y `(x:y)` when you visit port x on the server, it redirects you to port y inside this container. So port x needs to be distinct to avoid network errors.
+**image** is the docker image to be used from dockerhub.
+**ports** refer to the port mapping - external port on the left, internal port on the right. This means that if you map port x to port y `(x:y)` when you visit port x on the server, it redirects you to port y inside this container. So port x needs to be distinct to avoid network errors.
 
-**container_name **is the unique name assigned to the container.
+**container_name** is the unique name assigned to the container.
 **NB_USER** is usually the computing ID and **NB_UID** is the unique ID number for each user.
 Make sure the volumes are correct, with the users folders mapped.
 To generate the NotebookApp **password**, you need to run the following Python code:
