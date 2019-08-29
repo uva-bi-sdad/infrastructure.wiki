@@ -1,5 +1,4 @@
 
-# Combining and Importing Data to Database from the Command Line
 ## Scenario
 Directory (/mnt/bigdata/datafiles2010/) with zipped text files (csv but tab delimited), one for each month a the year, each with a header line
 
