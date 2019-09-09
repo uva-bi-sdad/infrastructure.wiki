@@ -14,6 +14,7 @@ anaconda3_acabezas:
         - /home/acabezas:/home/acabezas
         - /home/sdad/project_data/iarpa:/home/sdad/project_data/iarpa
         - /mnt/volume_nyc1_01:/mnt/volume_nyc1_01
+        - /mnt/volume_nyc1_02:/mnt/volume_nyc1_02
     ports:
         - "31029:8888"
     command: "start-notebook.sh \
@@ -58,7 +59,7 @@ Make sure you change permissions (chmod 777) on the following folders of the use
 
 Clone the infrastructure repo, cd to the .yml file you want to use, and run
 ```
-docker-compose -f filename.yml up -d
+docker-compose -f filename.yml up -d container_name
 ```
 
 the -f flag means you are passing a filename parameter and the -d stands for daemon which means the process of spinning up the containers occurs in the background. In case you are encountering errors, removing the -d flag will let you see the errors and help diagnose the issue
