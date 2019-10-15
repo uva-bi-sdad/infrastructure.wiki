@@ -1,14 +1,3 @@
----
-title: "Create Permission Groups on Rivanna"
-author: "Aaron Schroeder"
-date: "10/15/2019"
-output: 
-  html_document: 
-    keep_md: yes
----
-
-
-
 ## 1. Create Group in MyGroups
 
 ### Make sure that admins are also part of the users groups
