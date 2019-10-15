@@ -1,1 +1,1 @@
-Welcome to the infrastructure wiki!
+Welcome to the infrastructure wiki you chumps!
