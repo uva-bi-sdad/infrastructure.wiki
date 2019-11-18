@@ -1,4 +1,4 @@
-```r
+```R
 library(data.table)
 library(magrittr)
 
