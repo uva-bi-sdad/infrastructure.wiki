@@ -1,0 +1,1 @@
+\copy usda_tax_history_08 from /project/biocomplexity/sdad/projects-active/usda/bb/original/corelogic/corelogic_usda/tax/TaxHistory.Tax_History_08.csv WITH (FORMAT 'csv', DELIMITER E'\|', QUOTE E'\"', HEADER);
