@@ -27,3 +27,9 @@ newgrp <the_name_of_the_group>
 ```bash
 chown -R :<the_name_of_the_group> <a_directory>  #(don't foget the colon)
 ```
+
+## 5. chmod the directory
+
+```
+chmod -R 771 dirname
+```
