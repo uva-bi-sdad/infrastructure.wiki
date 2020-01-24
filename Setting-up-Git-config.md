@@ -1,7 +1,9 @@
-`git config --global user.name myname`
-`git config --global user.email computingid@virginia.edu`
-`git config --global github.user gh_login`
-`git config --global github.token gh_personal_access_token`
+```
+git config --global user.name myname
+git config --global user.email computingid@virginia.edu
+git config --global github.user gh_login
+git config --global github.token gh_personal_access_token
+```
 
 `touch ~/gitignore_global`
 
